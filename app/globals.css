@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: only light;
+  background-color: #f9f9f9;
+}
+
+body {
+  @apply bg-hh-off-white text-hh-charcoal font-sans antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #673ab7;
+}
+
+.parallax-hero {
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+}
+
+.gradient-overlay {
+  background: linear-gradient(
+    rgba(249, 249, 249, 0.15),
+    rgba(103, 58, 183, 0.35)
+  );
+}
+
+.sticky-action {
+  background: linear-gradient(135deg, #673ab7, #8e54e9);
+}
+
+.focus-ring {
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-hh-gold focus-visible:ring-offset-2 focus-visible:ring-offset-hh-off-white;
+}
+
+.sr-only-focusable:focus {
+  @apply not-sr-only;
+}
